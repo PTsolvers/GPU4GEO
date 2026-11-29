@@ -12,6 +12,31 @@ function hfun_dfmt(p::Vector{String})
 end
 
 # ===============================================
+# YouTube embeds (privacy-enhanced, responsive)
+#   {{youtube ID}} or {{youtube ID START_SECONDS}}
+#   {{ytplaylist PLAYLIST_ID}}
+# ===============================================
+
+function yt_embed(src::String, title::String)
+    return """
+    <div class="video-embed">
+      <iframe src="$src" title="$title" loading="lazy"
+              allow="encrypted-media; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    """
+end
+
+function hfun_youtube(p::Vector{String})
+    start = length(p) > 1 ? "?start=$(p[2])" : ""
+    return yt_embed("https://www.youtube-nocookie.com/embed/$(p[1])$start", "YouTube video")
+end
+
+function hfun_ytplaylist(p::Vector{String})
+    return yt_embed("https://www.youtube-nocookie.com/embed/videoseries?list=$(p[1])", "YouTube playlist")
+end
+
+# ===============================================
 # Logic to show the list of tags for a page
 # ===============================================
 

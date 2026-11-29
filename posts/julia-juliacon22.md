@@ -24,9 +24,8 @@ Don't miss the [Differentiable Earth system models in Julia minisymposium](https
 | 16:15 - 16:30 CEST | Examples of using gradients in the Solid Earth geosciences | Boris Kaus (JGU Mainz) |
 
 Live stream recording available on YouTube:
-~~~
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K2VtJe9baO4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-~~~
+
+{{youtube K2VtJe9baO4}}
 
 
 ### Tuesday July 26 - Julia for HPC minisymposium
@@ -52,15 +51,11 @@ Live stream recording available on YouTube:
 
 - Scalability of the Julia/GPU stack
 
-~~~
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fog1x9rs71Q?start=405" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-~~~
+{{youtube fog1x9rs71Q 405}}
 
 - Julia and GPU-HPC for geoscience applications
 
-~~~
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fog1x9rs71Q?start=5926" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-~~~
+{{youtube fog1x9rs71Q 5926}}
 
 ### Wednesday July 27 - JuliaCon main conference
 
