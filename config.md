@@ -28,6 +28,7 @@ nav_items = [
   "About" => "/about/",
   "∂GPU4GEO" => "/dgpu4geo/",
   "News"  => "/posts/",
+  "Videos" => "/videos/",
   "Team" => "/team/",
   "Software" => "/software/",
   "Publications" => "/publications/"
@@ -36,6 +37,7 @@ nav_items = [
 # Social URLs for the home page
 
 social_github   = "https://github.com/PTsolvers/"
+social_youtube  = "https://www.youtube.com/@gpu4geo"
 
 # Layout / Franklin specifics
 
