@@ -1,6 +1,7 @@
 +++
 
-prepath = ""
+# No `prepath` here: it would override the prefix set by the build action
+# (empty for the live site, previews/PR<N> for PR previews).
 
 ignore = ["website-memo.md", "_pubbot/"]
 

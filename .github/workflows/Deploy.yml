@@ -3,15 +3,84 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened, closed]
+
+# One run at a time for main, and per PR (a newer push to a PR cancels its
+# running build). Runs of different groups can overlap: the deploy step then
+# rebases onto gh-pages instead of force-pushing over the other run.
+concurrency:
+  group: deploy-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   docs:
+    # main, and open PRs from branches of this repo (PRs from forks cannot
+    # write to gh-pages)
+    if: >-
+      github.event_name == 'push' ||
+      (github.event.action != 'closed' &&
+       github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
-    permissions: write-all
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      # empty for main (site at the root), previews/PR<N> for a PR
+      PREVIEW: ${{ github.event_name == 'pull_request' && format('previews/PR{0}', github.event.number) || '' }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: 🚀 Build and Deploy
+      - name: 🛠️ Build
         uses: tlienart/xranklin-build-action@main
         with:
-          BASE_URL_PREFIX: "GPU4GEO"
+          BASE_URL_PREFIX: ""
+          PREVIEW: ${{ env.PREVIEW }}
+          DEPLOY: false
+
+      # Deploy here rather than in the build action, which force-pushes and
+      # would delete the previews/ folder on each deploy of main.
+      - name: 🚀 Deploy
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: __site
+          target-folder: ${{ env.PREVIEW }}
+          clean-exclude: previews/
+          force: false
+
+      - name: 💬 Comment preview link
+        if: github.event_name == 'pull_request' && github.event.action != 'synchronize'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr comment ${{ github.event.number }} --repo "$GITHUB_REPOSITORY" --body \
+            "🔍 Preview: https://gpu4geo.org/${PREVIEW}/ (live a minute or two after each build; removed when this PR is closed)"
+
+  cleanup:
+    if: >-
+      github.event_name == 'pull_request' && github.event.action == 'closed' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+
+      - name: 🧹 Remove PR preview
+        run: |
+          dir="previews/PR${{ github.event.number }}"
+          if [ ! -d "$dir" ]; then echo "No preview at $dir"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -rq "$dir"
+          git commit -qm "Remove preview of PR #${{ github.event.number }}"
+          for attempt in 1 2 3; do
+            git push origin gh-pages && exit 0
+            git pull --rebase origin gh-pages
+          done
+          exit 1

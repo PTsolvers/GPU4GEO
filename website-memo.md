@@ -21,6 +21,10 @@ julia> serve(clear=true)
 
 _If nothing shows up, open a browser and heat to `http://localhost:8000/`._
 
+## Previews
+
+Open a pull request against `main` from a branch of this repo: the site is built and published at `https://gpu4geo.org/previews/PR<N>/` (a comment on the PR gives the link), updated on each push, and removed when the PR is closed.
+
 ## Publishing workflow
 
 Most of the publishing workflow will result in adding markdown `.md` files in the [/posts](posts)
