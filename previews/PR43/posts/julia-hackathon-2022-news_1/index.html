@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Language" content="en">
+  <meta name="color-scheme" content="light dark">
+
+  
+
+  <meta name="author" content="GPU4GEO">
+  <meta name="description" content="GPU4GEO project website">
+  <meta name="keywords" content="GPU,Earth-sciences,Supercomputing">
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GPU4GEO">
+  <meta name="twitter:description" content="GPU4GEO project website">
+
+  <meta property="og:title" content="summary">
+  <meta property="og:description" content="GPU4GEO project website">
+  <meta property="og:type" content="website">
+
+  <title>GPU4GEO</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="/previews/PR43/css/coder.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/coder-dark.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/my_style.css" media="screen">
+
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-16x16.png" sizes="16x16">
+
+  <link rel="apple-touch-icon" href="/previews/PR43/assets/images/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/previews/PR43/assets/images/apple-touch-icon.png">
+
+  
+  <meta name="generator" content="Franklin.jl" />
+
+  
+
+  
+    <link rel="stylesheet" href="/previews/PR43/libs/highlight/github.min.css">
+  
+
+  <style>
+  :root {
+    --block-background: #f4f0ec;
+  }
+  .hljs {
+    padding: 1em;
+  }
+  </style>
+
+  <script>
+    // Apply saved theme early to prevent flash
+    const savedScheme = localStorage.getItem('colorscheme');
+    if (savedScheme === 'dark') {
+      document.body.classList.add('colorscheme-dark');
+    } else if (savedScheme === 'light') {
+      document.body.classList.add('colorscheme-light');
+    }
+  </script>
+
+</head>
+
+<body class="preload-transitions colorscheme-auto">
+
+  <div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+      <i class="fa fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <main class="wrapper ">
+
+  <main class="wrapper">
+
+    <nav class="navigation">
+  <section class="container">
+
+    <a class="navigation-title" href="/previews/PR43/">
+      GPU4GEO
+    </a>
+
+    <input type="checkbox" id="menu-toggle">
+    <label class="menu-button float-right" for="menu-toggle">
+      <i class="fa fa-bars fa-fw" aria-hidden="true"></i>
+    </label>
+
+    <ul class="navigation-list">
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/about/">About</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/dgpu4geo/">∂GPU4GEO</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/posts/">News</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/videos/">Videos</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/team/">Team</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/software/">Software</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/publications/">Publications</a>
+        </li>
+      
+
+      
+      
+    </ul>
+
+  </section>
+</nav>
+
+
+    <div class="content">
+
+        
+        <section class="container post">
+          <header>
+  <div class="post-title">
+    <h1 class="title">
+      <a class="title-link" href="/previews/PR43/posts/julia-hackathon-2022-news_1/index.html">
+        Julia hackathon 2022 - Stokes 3D, AD, and multi-AMDGPU
+      </a>
+    </h1>
+  </div>
+
+  <div class="post-meta">
+    
+      <div class="date">
+        <span class="posted-on">
+          <i class="fa fa-calendar" aria-hidden="true"></i>
+          <time datetime='2022-04-10'>
+            April 10, 2022
+          </time>
+        </span>
+
+        
+          <span class="reading-time">
+            <i class="fa fa-clock-o" aria-hidden="true"></i>
+            2-minute read
+          </span>
+        
+      </div>
+    
+
+    
+      <div class="tags">
+        <i class="fa fa-tag" aria-hidden="true"></i>
+        <span class="tag"><a href="/previews/PR43/tags/julia/">julia</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/coding/">coding</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/activities/">activities</a></span>
+      </div>
+    
+    </div>
+  </header>
+
+
+       
+       
+       
+<p>We held our first Hackathon on April 4-8 in Schwarzwald, focussing on a wide range of Julia topics. Here some attendee feedback.</p>
+<h2 id="stokes_3d,_ad,_and_multi_amdgpu_simulations" > Stokes 3D, AD, and multi-AMDGPU simulations<a class="heading-link" href="#stokes_3d,_ad,_and_multi_amdgpu_simulations">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Thibault Duretz</em></p>
+<img src="../../assets/images/news_stokes3d.png" alt="3D viscous Stokes solution" width="400"><p>The hackathon week has been extremely prolific, leading to numerous exciting discussions with participants about their projects, e.g., flexible composite viscous flow implementation, plasticity, marker-in-cell advection, pseudo-transient scheme, using <a href="https://github.com/tduretz/MDOODZ6.0">MDoodz</a> within Julia).</p>
+<p>Together with Ludovic Räss, I focused his efforts on the development of a plain Julia 3D Stokes-flow code based on the pseudo-transient method (see: <a href="https://github.com/tduretz/PT3D">https://github.com/tduretz/PT3D</a>). This script was subsequently employed by Boris Kaus and Valentin Churavy who tested the automatic differentiation tools provided by Julia, <a href="https://github.com/EnzymeAD/Enzyme.jl">Enzyme.jl</a>, which enables the automated computation of adjoint operators.</p>
+<p>The aim will be to port this 3D code for usage on multiple AMD GPUs. In order to get started, I've also worked on a 2D Poisson solver (see: <a href="https://github.com/luraess/ROCm-MPI/blob/main/scripts/diffusion_2D_kp.jl"><code>diffusion_2D_kp.jl</code></a> in <a href="https://github.com/luraess/ROCm-MPI">https://github.com/luraess/ROCm-MPI</a>) that was successfully run on 4 AMD MI50 GPUs, on the Goethe HLR cluster, University of Frankfurt. This success builds upon the latest development of <a href="https://github.com/eth-cscs/ImplicitGlobalGrid.jl">ImplicitGlobalGrid.jl</a> (to be soon merged into the master branch) to support AMD GPUs via the <a href="https://github.com/JuliaGPU/AMDGPU.jl">AMDGPU.jl</a> backend, besides existing support for <a href="https://github.com/JuliaGPU/AMDGPU.jl">CUDA.jl</a> (Nvidia GPUs). Both the AMD and Nvidia GPU backend implementations allow for ROCm- and CUDA-aware MPI, respectively, if the MPI library was built with according support.</p>
+
+
+      </section>
+    </div>
+
+    <footer class="footer">
+      <section class="container">
+        © 2026 GPU4GEO · Powered by
+  <a href="https://franklin.jl">Franklin.jl</a> &
+  <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
+      </section>
+    </footer>
+
+  </main>
+
+  
+
+  
+    <script src="/previews/PR43/libs/highlight/highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();hljs.configure({tabReplace: '    '});</script>
+  
+
+<script src="/previews/PR43/libs/coder.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Language" content="en">
+  <meta name="color-scheme" content="light dark">
+
+  
+
+  <meta name="author" content="GPU4GEO">
+  <meta name="description" content="GPU4GEO project website">
+  <meta name="keywords" content="GPU,Earth-sciences,Supercomputing">
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GPU4GEO">
+  <meta name="twitter:description" content="GPU4GEO project website">
+
+  <meta property="og:title" content="summary">
+  <meta property="og:description" content="GPU4GEO project website">
+  <meta property="og:type" content="website">
+
+  <title>GPU4GEO</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="/previews/PR43/css/coder.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/coder-dark.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/my_style.css" media="screen">
+
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-16x16.png" sizes="16x16">
+
+  <link rel="apple-touch-icon" href="/previews/PR43/assets/images/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/previews/PR43/assets/images/apple-touch-icon.png">
+
+  
+  <meta name="generator" content="Franklin.jl" />
+
+  
+
+  
+    <link rel="stylesheet" href="/previews/PR43/libs/highlight/github.min.css">
+  
+
+  <style>
+  :root {
+    --block-background: #f4f0ec;
+  }
+  .hljs {
+    padding: 1em;
+  }
+  </style>
+
+  <script>
+    // Apply saved theme early to prevent flash
+    const savedScheme = localStorage.getItem('colorscheme');
+    if (savedScheme === 'dark') {
+      document.body.classList.add('colorscheme-dark');
+    } else if (savedScheme === 'light') {
+      document.body.classList.add('colorscheme-light');
+    }
+  </script>
+
+</head>
+
+<body class="preload-transitions colorscheme-auto">
+
+  <div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+      <i class="fa fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <main class="wrapper ">
+
+  <main class="wrapper">
+
+    <nav class="navigation">
+  <section class="container">
+
+    <a class="navigation-title" href="/previews/PR43/">
+      GPU4GEO
+    </a>
+
+    <input type="checkbox" id="menu-toggle">
+    <label class="menu-button float-right" for="menu-toggle">
+      <i class="fa fa-bars fa-fw" aria-hidden="true"></i>
+    </label>
+
+    <ul class="navigation-list">
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/about/">About</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/dgpu4geo/">∂GPU4GEO</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/posts/">News</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/videos/">Videos</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/team/">Team</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/software/">Software</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/publications/">Publications</a>
+        </li>
+      
+
+      
+      
+    </ul>
+
+  </section>
+</nav>
+
+
+    <div class="content">
+
+        
+        <section class="container post">
+          <header>
+  <div class="post-title">
+    <h1 class="title">
+      <a class="title-link" href="/previews/PR43/posts/julia-hackathon-v8-2025-news_1/index.html">
+        Julia hackathon v8.0 2025 - Outcome
+      </a>
+    </h1>
+  </div>
+
+  <div class="post-meta">
+    
+      <div class="date">
+        <span class="posted-on">
+          <i class="fa fa-calendar" aria-hidden="true"></i>
+          <time datetime='2025-12-01'>
+            December 1, 2025
+          </time>
+        </span>
+
+        
+          <span class="reading-time">
+            <i class="fa fa-clock-o" aria-hidden="true"></i>
+            3-minutes read
+          </span>
+        
+      </div>
+    
+
+    
+      <div class="tags">
+        <i class="fa fa-tag" aria-hidden="true"></i>
+        <span class="tag"><a href="/previews/PR43/tags/julia/">Julia</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/coding/">coding</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/activities/">activities</a></span>
+      </div>
+    
+    </div>
+  </header>
+
+
+       
+       
+       
+<div class="toc"><ol><li><a href="#heat_conduction_and_lamem.jl">Heat conduction and LaMEM.jl</a></li><li><a href="#petsc.jl">PETSc.jl</a></li><li><a href="#playing_with_chmy.jl_v0.2">Playing with Chmy.jl v0.2</a></li><li><a href="#introducing_advection_into_dedloc">Introducing Advection into DEDLoc</a></li><li><a href="#flexopt.jl">flexOPT.jl</a></li><li><a href="#plastic_yielding_in_mdoodz7">Plastic yielding in MDOODZ7</a></li></ol></div><p>We held our seventh (8th!) GPU4GEO Julia hackathon on November 24-28, 2025 in Black Forest (DE), focussing on a wide range of Julia topics. Hereafter a glimpse into the progress made by some participants on various Julia-related projects and some visual impressions...</p>
+<p>...but first a glimpse into
+
+<center>
+    <img src="../../assets/images/hack8_1.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_2.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_7.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_4.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_5.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_6.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_3.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_8.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+    <img src="../../assets/images/hack8_9.jpg" title="Hackathon v8 impressions" alt="Hackathon v8 impressions" width="25%">
+</center>
+
+the hackathon's daily routine.</p>
+<h2 id="heat_conduction_and_lamem.jl" > Heat conduction and LaMEM.jl<a class="heading-link" href="#heat_conduction_and_lamem.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Jana David</em></p>
+<p>Following up on work started during the Hackathon v7 in April 2025, I worked on experimental simulations using <a href="https://github.com/JuliaGeodynamics/LaMEM.jl">LaMEM.jl</a>. Now, for my Master’s thesis, I am studying heat diffusion codes using the pseudo-transient solution method to leverage GPU acceleration.</p>
+<center>
+    <img src="../../assets/images/h8_jd_temp.png" title="Heat diffusion" alt="Heat diffusion" width="28.6%">
+    <img src="../../assets/images/h8_jd_heat.gif" title="Heat diffusion" alt="Heat diffusion" width="35%">
+</center><p>Thanks to valuable feedback, I gained a better understanding of <a href="https://github.com/PTsolvers/Chmy.jl">Chmy.jl</a>, a package designed for discretising and prototyping transient (heat conduction) problems using an iterative finite-difference schemes. That is initially challenging for beginners, but with practice it enables rapid experimentation with boundary conditions, time-stepping strategies, and spatial discretisation without requiring deep expertise in low-level code optimisation. I took the opportunity to engage directly with the developers of the packages I use daily. I hope future Master’s students will have similar opportunities to connect with the modelling community and enrich their research.</p>
+<h2 id="petsc.jl" > PETSc.jl<a class="heading-link" href="#petsc.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Boris Kaus</em></p>
+<p><a href="petsc.org">PETSc</a> is an important package for scientific computing on massively parallel high-performance computers. It is used in one way or the other in many open-source packages where it allows users to discretise the governing equations in parallel and use a whole zoo of customisable solvers to solve them in parallel (while changing the solvers with command-line options). Having a Julia interface to PETSc is therefore a natural request from users. This indeed exists in the form of <a href="https://github.com/JuliaParallel/PETSc.jl">PETSc.jl</a> of which Boris is a maintainer. Unfortunately, only a very small part of PETSc was wrapped to Julia because we created manual wrappers for every function. Since PETSc is a huge library with many decades of development manpower going into it by a large team of (mostly) volunteers, making wrappers for the full library in this way is nearly impossible.</p>
+<p>Since our first hackathon, we have been working on improving PETSc support in Julia. Initial efforts focussed in preparing precompiled binaries of the PETSc library, that work on all modern operating systems <code>PETSc_jll</code> (The Yggdrasil build recipe is <a href="https://github.com/JuliaPackaging/Yggdrasil/blob/master/P/PETSc/build_tarballs.jl">here</a>). Thanks to this we could precompile binaries for the geodynamic code <a href="https://github.com/UniMainzGeo/LaMEM">LaMEM</a> that work on all operating systems which is a great help for users (see <a href="https://github.com/JuliaGeodynamics/LaMEM.jl/">LaMEM.jl</a>).</p>
+<p>The issue with the <code>PETSc.jl</code> package was the difficulty of wrapping all functions. The beginning of the package dates back to 2016. But after many years of stalling development, because the initial contributors took up other jobs, Jeremy Kozdon and Boris started to work on this again in 2021. The ultimate goal was always to create automatic wrappers for the whole library, and Jeremy made fantastic progress during those days (using Clang). Yet, after Jeremy moved to industry this effort mostly stalled as well (lack of time on Boris side). More recently, Viral Shah helped to ensure that the main code was working again with more recent Julia versions. Yet, the limited functionality remained.</p>
+<p>This changed more recently, mostly because the main PETSc developer, Barry Smith, created a python script to automatically read in the whole PETSc library and return every function, structure etc, with arguments and types. Boris utilised that to automatically wrap the whole library, which started in september 2025 and is now achieved. Whereas the wrapping is not fully fool-proof (it does require manual work in some cases), it has the nice features that it automatically converts the docstrings from C to Julia and that it returns output objects in a more Julia-manner. Whereas the library is in principle wrapped, we can only know for sure if it works properly if we have tests for it all. Several years back Jeremy, Nicolas Berlie, Pascal Aellig and Boris created a whole range of tests for parts of PETSc (such as <code>Mat</code>, <code>KSP</code>, <code>SNES</code>, <code>Vec</code>, <code>DMDA</code>, <code>DMStag</code> objects). Before and during the hackathon Boris continued the work to make these tests compatible with the latest version of the library. The work is not fully finished, but we are nearly there. If you want to have a look, check out:
+<a href="https://github.com/JuliaParallel/PETSc.jl/tree/bk/wrapping_tests">https://github.com/JuliaParallel/PETSc.jl/tree/bk/wrapping_tests</a></p>
+<p>Once these tests are finalised and we clean up the documentation, a pull request will follow. We still need more tests for other parts of the library (say the <code>DMPLEX</code> interface to generate finite-element codes), but we leave that for future pull requests.</p>
+<p>Having a Julia interface to PETSc, rather than using PETSc directly from C brings many advantages. We can, for example, combine automatic differentiation tools of Julia to compute the jacobian. We have callback functions from PETSc to Julia to define residual functions. At the same time, we can use the full PETSc ecosystem to solve the equations with multigrid without having to code this up manually. This all works on MPI parallel machines as well. It can directly be combined with the whole Julia ecosystem (plotting, machine learning etc.). Here the results of the <code>porosity_waves.jl</code> example in 1D, which gives nice Newton convergence at every solution step:</p>
+<center>
+    <img src="../../assets/images/h8_porositywave.png" title="Porosity wave example using PETSc.jl" alt="Porosity wave example using PETSc.jl" width="75%">
+</center><h2 id="playing_with_chmy.jl_v0.2" > Playing with Chmy.jl v0.2<a class="heading-link" href="#playing_with_chmy.jl_v0.2">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Boris Kaus & Ivan Utkin</em></p>
+<p>Ivan presented Chmy v0.2 during the Hackathon, which is a game-changer for everyone interested in solving PDE's using (staggered) finite difference. It basically uses a symbolic language to construct the discretisation, which is computed at compile-time, and thus comes at no costs during code execution.</p>
+<p>Boris did some finger-warming exercises with it and wrote some 1D & 2D acoustic wave equation codes.</p>
+<center>
+    <img src="../../assets/images/h8_2D_acoustic_waves.png" title="2D acoustic wave equation" alt="2D acoustic wave equation" width="75%">
+</center><h2 id="introducing_advection_into_dedloc" > Introducing Advection into DEDLoc<a class="heading-link" href="#introducing_advection_into_dedloc">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Arne Spang & Albert de Montserrat</em></p>
+<p>Albert and me met a few weeks ago to add advection (i.e <a href="https://github.com/JuliaGeodynamics/JustPIC.jl">JustPIC</a>) to the 2D version of <a href="https://github.com/ArneSpang/DEDLoc">DEDLoc</a>. I finished the work at the hackathon and tested several cases for my thermal runaway models. Considering advection of temperature reduces the maximum temperature by about 100 C and maximum velocities by about one order of magnitude. Interpolating directly from particles to cell centers results in a smaller impact. For a strongly refined grid, the effect on temperature is still large, but velocities are almost unaffected by advection. Interpolating directly to centers does not work here yet, so work remains in progress.</p>
+<center>
+    <img src="../../assets/images/h8_advection.png" title="Effects of adding advection to highly localized thermal runaway." alt="Effects of adding advection to highly localized thermal runaway." width="75%">
+</center><h2 id="flexopt.jl" > flexOPT.jl<a class="heading-link" href="#flexopt.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Nobuaki Fuji & Thibault Duretz</em></p>
+<p>While still under construction, <a href="https://github.com/seismobassoon/flexOPT">flexOPT</a> can now handle many data formats (including your drawing) to compute seismic wave propagation, neutrino propagation (more to come, I hope). During this 8th edition of hackathon, I was concentrated on the optimisation of compact operator coefficients construction with the aid of GPU. Unlike equation 42 of <a href="https://arxiv.org/abs/2505.02320">Fuji and Duretz (2025), still unpublished</a>, Thibault and I wanted to propose to use mixture of Taylor expansions from all the points in time and space concerned, which rapidly increases the number of for-loop... Thanks to Ludo and Ivan, I was able to make that motor work. But since I do not have still sexy figures, here I just show the whatsoever model that you can literally draw by yourself.</p>
+<center>
+    <img src="../../assets/images/h8_flexOPT.png" title="model anything" alt="model anything" width="75%">
+</center><h2 id="plastic_yielding_in_mdoodz7" > Plastic yielding in MDOODZ7<a class="heading-link" href="#plastic_yielding_in_mdoodz7">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Lorenzo Candioti</em></p>
+<p>During the hackathon, I started implementing the combined mode-I/mode-II yield function proposed by <a href="https://doi.org/10.5194/gmd-18-7035-2025">Popov et al. (2025)</a> into the geodynamic modelling software <a href="https://github.com/tduretz/MDOODZ7.0">MDOODZ7</a>. I began by reproducing a 0D stress integration test of their parameterization in Julia, validating its mechanics. I then integrated the yield function into MDOODZ7, enhancing its ability to simulate crustal fracturing processes.</p>
+<center>
+    <img src="../../assets/images/h8_AccVolPlasticStrain.gif" title="Plastic yielding" alt="Plastic yielding" width="50%">
+</center><p>The GIF shows the thermomechanical evolution of a magma chamber, represented as a circular thermal anomaly in the crust. This anomaly induces thermal stresses, increasing the volumetric plastic strain at the chamber’s apex. In this region, the elevated probability of tensile fracturing indicates a potential for eruptions.</p>
+
+
+      </section>
+    </div>
+
+    <footer class="footer">
+      <section class="container">
+        © 2026 GPU4GEO · Powered by
+  <a href="https://franklin.jl">Franklin.jl</a> &
+  <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
+      </section>
+    </footer>
+
+  </main>
+
+  
+
+  
+    <script src="/previews/PR43/libs/highlight/highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();hljs.configure({tabReplace: '    '});</script>
+  
+
+<script src="/previews/PR43/libs/coder.min.js"></script>
+
+</body>
+</html>

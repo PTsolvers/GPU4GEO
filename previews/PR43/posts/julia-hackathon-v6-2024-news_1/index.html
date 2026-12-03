@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Language" content="en">
+  <meta name="color-scheme" content="light dark">
+
+  
+
+  <meta name="author" content="GPU4GEO">
+  <meta name="description" content="GPU4GEO project website">
+  <meta name="keywords" content="GPU,Earth-sciences,Supercomputing">
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="GPU4GEO">
+  <meta name="twitter:description" content="GPU4GEO project website">
+
+  <meta property="og:title" content="summary">
+  <meta property="og:description" content="GPU4GEO project website">
+  <meta property="og:type" content="website">
+
+  <title>GPU4GEO</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="/previews/PR43/css/coder.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/coder-dark.min.css" media="screen">
+  <link rel="stylesheet" href="/previews/PR43/css/my_style.css" media="screen">
+
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/previews/PR43/assets/images/favicon-16x16.png" sizes="16x16">
+
+  <link rel="apple-touch-icon" href="/previews/PR43/assets/images/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/previews/PR43/assets/images/apple-touch-icon.png">
+
+  
+  <meta name="generator" content="Franklin.jl" />
+
+  
+
+  
+    <link rel="stylesheet" href="/previews/PR43/libs/highlight/github.min.css">
+  
+
+  <style>
+  :root {
+    --block-background: #f4f0ec;
+  }
+  .hljs {
+    padding: 1em;
+  }
+  </style>
+
+  <script>
+    // Apply saved theme early to prevent flash
+    const savedScheme = localStorage.getItem('colorscheme');
+    if (savedScheme === 'dark') {
+      document.body.classList.add('colorscheme-dark');
+    } else if (savedScheme === 'light') {
+      document.body.classList.add('colorscheme-light');
+    }
+  </script>
+
+</head>
+
+<body class="preload-transitions colorscheme-auto">
+
+  <div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+      <i class="fa fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <main class="wrapper ">
+
+  <main class="wrapper">
+
+    <nav class="navigation">
+  <section class="container">
+
+    <a class="navigation-title" href="/previews/PR43/">
+      GPU4GEO
+    </a>
+
+    <input type="checkbox" id="menu-toggle">
+    <label class="menu-button float-right" for="menu-toggle">
+      <i class="fa fa-bars fa-fw" aria-hidden="true"></i>
+    </label>
+
+    <ul class="navigation-list">
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/about/">About</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/dgpu4geo/">∂GPU4GEO</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/posts/">News</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/videos/">Videos</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/team/">Team</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/software/">Software</a>
+        </li>
+      
+        <li class="navigation-item">
+          <a class="navigation-link" href="/previews/PR43/publications/">Publications</a>
+        </li>
+      
+
+      
+      
+    </ul>
+
+  </section>
+</nav>
+
+
+    <div class="content">
+
+        
+        <section class="container post">
+          <header>
+  <div class="post-title">
+    <h1 class="title">
+      <a class="title-link" href="/previews/PR43/posts/julia-hackathon-v6-2024-news_1/index.html">
+        Julia hackathon v6.0 2024 - Outcome
+      </a>
+    </h1>
+  </div>
+
+  <div class="post-meta">
+    
+      <div class="date">
+        <span class="posted-on">
+          <i class="fa fa-calendar" aria-hidden="true"></i>
+          <time datetime='2024-10-22'>
+            October 22, 2024
+          </time>
+        </span>
+
+        
+          <span class="reading-time">
+            <i class="fa fa-clock-o" aria-hidden="true"></i>
+            3-minutes read
+          </span>
+        
+      </div>
+    
+
+    
+      <div class="tags">
+        <i class="fa fa-tag" aria-hidden="true"></i>
+        <span class="tag"><a href="/previews/PR43/tags/julia/">julia</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/coding/">coding</a></span><span class="separator">•</span><span class="tag"><a href="/previews/PR43/tags/activities/">activities</a></span>
+      </div>
+    
+    </div>
+  </header>
+
+
+       
+       
+       
+<div class="toc"><ol><li><a href="#chmy.jl_finite_differences_and_staggered_grids">Chmy.jl - Finite differences and staggered grids</a></li><li><a href="#convection_code">Convection code</a></li><li><a href="#permeability_in_geoparams">Permeability in GeoParams</a></li><li><a href="#implicit_solvers_with_enzyme.jl">Implicit solvers with Enzyme.jl</a></li><li><a href="#using_enzyme.jl_to_calculate_adjoint_sensitivies_within_justrelax.jl">Using Enzyme.jl to calculate adjoint sensitivies within JustRelax.jl</a></li><li><a href="#new_metal_backend_for_parallelstencil.jl">New Metal backend for ParallelStencil.jl</a></li></ol></div><p>We held our sixth GPU4GEO Julia hackathon on October 07-11, 2024 in Black Forest (DE), focussing on a wide range of Julia topics. Hereafter a glimpse into the progress made by some participants on various Julia-related projects and some visual impressions.</p>
+<h2 id="chmy.jl_finite_differences_and_staggered_grids" > Chmy.jl - Finite differences and staggered grids<a class="heading-link" href="#chmy.jl_finite_differences_and_staggered_grids">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>You Wu, Ivan Utkin, Ludovic Räss</em></p>
+<p>It has been a fruitful week, where we restructured the package structure and we also further furnished the documentation of <a href="https://github.com/PTsolvers/Chmy.jl">Chmy.jl</a>, targeting on the distributed usage of it.</p>
+<p>In order to allow users to use all submodules with a single <code>using Chmy</code> statement, we refactored the API to export symbols in submodules explicitly as addressed in <a href="https://github.com/PTsolvers/Chmy.jl/pull/51">PR #51</a>. Instead of relying on an external package such as <code>Reexport.jl</code>, we decided to manually export all relevant symbols to avoid unnecessary package dependencies.</p>
+<p>With <a href="https://github.com/PTsolvers/Chmy.jl/pull/56">PR #56</a>, we aim to provide a comprehensive yet beginner-friendly documentation to distributed usage of Chmy.jl for our users. To do this, we provide a conceptual introduction to distributed computing generally under the section <a href="https://ptsolvers.github.io/Chmy.jl/dev/concepts/distributed/"><code>Distributed</code></a>. For more experienced users, one can start with a simple script for solving a 2D diffusion example under the section <a href="https://ptsolvers.github.io/Chmy.jl/dev/using_chmy_with_mpi/">Using Chmy.jl with MPI</a>.</p>
+<h2 id="convection_code" > Convection code<a class="heading-link" href="#convection_code">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Paul Tackley</em></p>
+<p><strong>A Julia spherical annulus convection program.</strong> The program solves the 2D spherical annulus variable-viscosity equations as given in <a href="https://doi.org/10.1016/j.pepi.2008.07.037">Hernlund & Tackley (2008)</a>, on a staggered grid using the direct solver. Some anomalous behaviour is observed relative to the test cases reported in that paper, so more testing/debugging is needed. Once perfected it will be posted online for general use.</p>
+<center>
+    <img src="../../assets/images/convect_annulus.png" title="Annulus convection" alt="Annulus convection" width="75%">
+</center><h2 id="permeability_in_geoparams" > Permeability in GeoParams<a class="heading-link" href="#permeability_in_geoparams">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Pascal Aellig, Jacob Frasunkiewicz</em></p>
+<p>Over the course of the week, we have been discussing and adding Permeability laws to <a href="https://github.com/JuliaGeodynamics/GeoParams.jl">GeoParams.jl</a>. Currently, there are four laws that can now be added and called from the <code>MaterialParams</code> structure. Part one of many has been merged in PR <a href="https://github.com/JuliaGeodynamics/GeoParams.jl/pull/225">#225</a>, so stay tuned for more over the course of the next few weeks as we implement computational routines to facilitate the writing of two-phase codes.</p>
+<h2 id="implicit_solvers_with_enzyme.jl" > Implicit solvers with Enzyme.jl<a class="heading-link" href="#implicit_solvers_with_enzyme.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Lorenzo Candioti, Valentin Churavy</em></p>
+<p>We developed a workflow to solve partial differential equations (PDEs) with implicit schemes using the automatic differentiation package <a href="https://github.com/EnzymeAD/Enzyme.jl">Enzyme.jl</a>. Using Enzyme to solve PDEs typically involves spelling out the residual form of the equations and differentiating this function w.r.t. the solution variable. The resulting Vector-Jacobian-Product (VJP, or Jacobian-Vector-Product, JVP) is then used to assemble the sparse Jacobian needed to solve the equations. The newly developed workflow relies on Krylov solvers which only need the JVP (or VJP) as input to solve the system of equations, thus avoiding the computationally expensive part of assembling the full Jacobian. Tested on a simple 1D Diffusion Equation, the new workflow is ca. 1.5x faster compared to the full Jacobian assembly approach.</p>
+<pre><code class="julia-repl">                        Matrix-free
+──────────────────────────────────────────────────────────────────────
+                             Time                    Allocations
+                    ───────────────────────   ────────────────────────
+ Tot / % measured:       989ms / 100.0%           1.07MiB /  71.3%
+
+Section     ncalls     time    %tot     avg     alloc    %tot      avg
+──────────────────────────────────────────────────────────────────────
+iteration        1    989ms  100.0%   989ms    785KiB  100.0%   785KiB
+  gmres          9    988ms  100.0%   110ms   78.9KiB   10.1%  8.77KiB
+    jvp      43.3k    276ms   28.0%  6.38μs     0.00B    0.0%    0.00B
+  forward       10   82.2μs    0.0%  8.22μs     0.00B    0.0%    0.00B
+  inc            9   44.4μs    0.0%  4.93μs     0.00B    0.0%    0.00B
+──────────────────────────────────────────────────────────────────────
+                        Jacobian assembly
+───────────────────────────────────────────────────────────────────────
+                              Time                    Allocations
+                     ───────────────────────   ────────────────────────
+  Tot / % measured:       1.43s / 100.0%           56.7MiB /  99.2%
+
+Section      ncalls     time    %tot     avg     alloc    %tot      avg
+───────────────────────────────────────────────────────────────────────
+iteration         1    1.43s  100.0%   1.43s   56.2MiB  100.0%  56.2MiB
+  assembly        9    1.40s   98.2%   156ms   15.0MiB   26.6%  1.66MiB
+    jvp       90.0k    625ms   43.8%  6.94μs     0.00B    0.0%    0.00B
+  solve           9   24.8ms    1.7%  2.76ms   40.5MiB   72.1%  4.50MiB
+  forward        10   73.0μs    0.0%  7.30μs     0.00B    0.0%    0.00B
+───────────────────────────────────────────────────────────────────────</code></pre>
+<h2 id="using_enzyme.jl_to_calculate_adjoint_sensitivies_within_justrelax.jl" > Using Enzyme.jl to calculate adjoint sensitivies within JustRelax.jl<a class="heading-link" href="#using_enzyme.jl_to_calculate_adjoint_sensitivies_within_justrelax.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Christian Schuler, Valentin Churavy, Albert de Montserrat, Pascal Aellig</em></p>
+<p><a href="https://github.com/omlins/ParallelStencil.jl">ParallelStencil.jl</a> has been made compatible with the latest <a href="https://github.com/EnzymeAD/Enzyme.jl">Enzyme.jl</a> version (PR <a href="https://github.com/omlins/ParallelStencil.jl/pull/169">#169</a> and PR <a href="https://github.com/omlins/ParallelStencil.jl/pull/170">#170</a>). With the help of <a href="https://github.com/EnzymeAD/Enzyme.jl">Enzyme.jl</a> and <a href="https://github.com/omlins/ParallelStencil.jl">ParallelStencil.jl</a> the neccessary vector-Jacobian products (VJP) for the adjoint solve in <a href="https://github.com/PTsolvers/JustRelax.jl">JustRelax.jl</a> can be calculated. Work has also been done to make the adjoint solve work on multiple GPUs/CPUs. The figure shows a viscoelastic falling block example with adjoint sensitivities w.r.t. to the viscosity and density.</p>
+<center>
+    <img src="../../assets/images/AdjointSensitivities.png" title="Falling Block" alt="FallingBlock" width="75%">
+</center><h2 id="new_metal_backend_for_parallelstencil.jl" > New Metal backend for ParallelStencil.jl<a class="heading-link" href="#new_metal_backend_for_parallelstencil.jl">
+  <i class="fa fa-link" aria-hidden="true"></i>
+</a>
+</h2><p><em>Giacomo Aloisi, Samuel Omlin</em></p>
+<p>During the week we have implemented a <a href="https://github.com/JuliaGPU/Metal.jl">Metal.jl</a> backend for <a href="https://github.com/omlins/ParallelStencil.jl">ParallelStencil.jl</a>! 🎉🎉🎉
+This will allow users to exploit their Apple silicon GPUs like the M1, M2 and M3 chips that are available on modern macOS laptops, to use with ParallelStencil for an amazing speedup!</p>
+<p>This is the PR <a href="https://github.com/omlins/ParallelStencil.jl/pull/175">#175</a> with the changes, so stay tuned for a new release soon!</p>
+
+
+      </section>
+    </div>
+
+    <footer class="footer">
+      <section class="container">
+        © 2026 GPU4GEO · Powered by
+  <a href="https://franklin.jl">Franklin.jl</a> &
+  <a href="https://github.com/luizdepra/hugo-coder/">Coder</a>.
+      </section>
+    </footer>
+
+  </main>
+
+  
+
+  
+    <script src="/previews/PR43/libs/highlight/highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();hljs.configure({tabReplace: '    '});</script>
+  
+
+<script src="/previews/PR43/libs/coder.min.js"></script>
+
+</body>
+</html>
