@@ -4,6 +4,7 @@ header = "Publications"
 
 ### 2026
 
+- Magrini, F., De Siena, L., Forni, F., Diaferia, G., Riel, N., and Kaus, B. J. P. (2026). **Petroseismic evidence for eruptible magma underneath Toba.** Science, 394(6829), 1238–1242. [https://doi.org/10.1126/science.aeg9760](https://doi.org/10.1126/science.aeg9760)
 - de Montserrat, A., Aellig, P. S., Räss, L., Schuler, C., Duretz, T., and Kaus, B. J. P. (2026). **A GPU-accelerated geodynamic modelling framework: JUSTRELAX.JL v0.8.** EGUsphere (preprint). [https://doi.org/10.5194/egusphere-2026-5366](https://doi.org/10.5194/egusphere-2026-5366)
 - Liu, H., Sun, B., Kaus, B. J. P., Spang, A., Riel, N., Yang, J., and Zhao, L. (2026). **Gravity-Driven Settling of a Dense Melt Core: A Plausible Mechanism for Decadal Subsidence at Changbaishan Volcano.** Journal of Geophysical Research: Solid Earth, 131(11), e2026JB035547. [https://doi.org/10.1029/2026jb035547](https://doi.org/10.1029/2026jb035547)
 - Fackler, P. W., Valero-Lara, P., Miniskar, N. R., Hahn, S., Mankad, H., Chiang, D., Gonzalez, J., Gonzalez, J., Huante, A., Tang, Y. K., Yang, E., Winogrodzki, C. A., Bhirud, R., Samaroo, J., Alomairy, R., Edelman, A., Blaschke, J., Schanen, M., Diehl, P., Pelofske, E., Boussuge, J.-F., Räss, L., Marras, S., Nagai, Y., Vetter, J. S., Teranishi, K., and Godoy, W. F. (2026). **JACC v1.0: High-productivity Performance Portability in the LLVM-compiled Julia Language.** Research Square (preprint). [https://doi.org/10.21203/rs.3.rs-10856841/v1](https://doi.org/10.21203/rs.3.rs-10856841/v1)
